@@ -1,0 +1,56 @@
+# PRZYKLAD (zanonimizowany): plik generuje selkies-gen.sh; na serwerze jest tu 15 pulpitow, porty 3101-3115
+services:
+  admin1:
+    image: selkies-qgis:2
+    container_name: selkies-admin1
+    restart: unless-stopped
+    environment: { PUID: "1001", PGID: "1001", TZ: Europe/Warsaw, LANG: pl_PL.UTF-8, LC_ALL: pl_PL.UTF-8, LANGUAGE: "pl_PL:pl", TITLE: "Pulpit Linux - admin1", SELKIES_ENABLE_SHARING: "false" }
+    ports: [ "127.0.0.1:3101:3000" ]
+    shm_size: 1gb
+    mem_limit: 4g
+    volumes:
+      - /srv/selkies/admin1:/config
+      - /usr/share/themes:/config/.themes:ro
+      - /usr/share/icons:/config/.icons:ro
+      - /usr/share/fonts/truetype/ubuntu:/config/.fonts/ubuntu:ro
+      - /usr/share/gard:/usr/share/gard:ro
+      - type: bind
+        source: /home/admin1
+        target: /config/Dom
+        bind: { propagation: rslave }
+  uzytkownik1:
+    image: selkies-qgis:2
+    container_name: selkies-uzytkownik1
+    restart: unless-stopped
+    environment: { PUID: "1002", PGID: "1002", TZ: Europe/Warsaw, LANG: pl_PL.UTF-8, LC_ALL: pl_PL.UTF-8, LANGUAGE: "pl_PL:pl", TITLE: "Pulpit Linux - uzytkownik1", SELKIES_ENABLE_SHARING: "false" }
+    ports: [ "127.0.0.1:3102:3000" ]
+    shm_size: 1gb
+    mem_limit: 4g
+    volumes:
+      - /srv/selkies/uzytkownik1:/config
+      - /usr/share/themes:/config/.themes:ro
+      - /usr/share/icons:/config/.icons:ro
+      - /usr/share/fonts/truetype/ubuntu:/config/.fonts/ubuntu:ro
+      - /usr/share/gard:/usr/share/gard:ro
+      - type: bind
+        source: /home/uzytkownik1
+        target: /config/Dom
+        bind: { propagation: rslave }
+  uzytkownik2:
+    image: selkies-qgis:2
+    container_name: selkies-uzytkownik2
+    restart: unless-stopped
+    environment: { PUID: "1003", PGID: "1003", TZ: Europe/Warsaw, LANG: pl_PL.UTF-8, LC_ALL: pl_PL.UTF-8, LANGUAGE: "pl_PL:pl", TITLE: "Pulpit Linux - uzytkownik2", SELKIES_ENABLE_SHARING: "false" }
+    ports: [ "127.0.0.1:3103:3000" ]
+    shm_size: 1gb
+    mem_limit: 4g
+    volumes:
+      - /srv/selkies/uzytkownik2:/config
+      - /usr/share/themes:/config/.themes:ro
+      - /usr/share/icons:/config/.icons:ro
+      - /usr/share/fonts/truetype/ubuntu:/config/.fonts/ubuntu:ro
+      - /usr/share/gard:/usr/share/gard:ro
+      - type: bind
+        source: /home/uzytkownik2
+        target: /config/Dom
+        bind: { propagation: rslave }

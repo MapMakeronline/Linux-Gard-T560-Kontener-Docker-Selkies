@@ -1,0 +1,12 @@
+# GARD 16.12.2026: dwa pulpity z ciezkim QGIS - sufit 8 GB, gwarancja 4 GB.
+# Osobny plik, bo docker-compose.yml nadpisuje selkies-gen.sh (tam wszyscy 4g).
+# Compose wczytuje ten plik sam przy `docker compose up` w tym katalogu (bez -f).
+services:
+  uzytkownik1:
+    mem_limit: 8g
+    memswap_limit: 12g
+    mem_reservation: 4g
+  uzytkownik2:
+    mem_limit: 8g
+    memswap_limit: 12g
+    mem_reservation: 4g
