@@ -12,6 +12,7 @@ Dane w repozytorium są zanonimizowane: loginy zamienione na `admin1`, `uzytkown
 |---|---|
 | `stos/` | `selkies-gen.sh` (generuje `docker-compose.yml` i `porty.txt` dla listy kont), przykładowy `docker-compose.yml`, `docker-compose.override.yml` (większa pamięć dla pulpitów z ciężkim QGIS), `ikony-wszyscy.sh` (skróty na pulpicie: Pliki, Poczta, Czas pracy, Zespół) |
 | `stos/obraz/` | `selkies-qgis:3` = `selkies-qgis:2` + QGIS 3.44 LTR z qgis.org |
+| `stos/obraz-windows/` | warstwa „wygląd Windows” na obrazach `:2`, `:3`, `:2-zosia` (pasek docklike, xfce4-panel-profiles, nazwa konta w menu Start); `zbuduj.sh` buduje pod tymi samymi nazwami, stare zostają jako `<tag>-przed-windows` |
 | `stos/obraz-zosia/` | wariant obrazu z małymi dodatkowymi pakietami dla jednego pulpitu |
 | `pulpity-na-zadanie/` | usługa `gard-pulpity`: włącza pulpit przy wejściu na stronę, wyłącza po `PROG_MINUT` bez połączenia i po bezczynności (ostrzeżenie na pulpicie); dziennik QGIS |
 | `pulpit-xfce/` | wygląd pulpitu sprzed zmian: ustawienia XFCE (`xfconf`) i przyciski paska – pasek na dole, menu Whisker, motyw Mint-Y-Aqua, czcionka Ubuntu |

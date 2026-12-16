@@ -32,8 +32,8 @@ grep -E '^(login1|login2) ' porty.txt | ./wdroz-wylaczone.sh   # wyłączone pul
 - Przed `wdroz-wylaczone.sh` wstrzymaj automatyczne wyłączanie (`WLACZONE=""` w `/etc/gard-pulpity/ustawienia.conf`),
   inaczej usługa zatrzyma świeżo uruchomiony pulpit w ciągu minuty. Po wdrożeniu przywróć `WLACZONE="*"`.
 - Kopia ustawień sprzed zmiany: `~/.config/xfce4/xfconf/kopia-przed-windows-<data>` w każdym pulpicie.
-- Pakiety `xfce4-docklike-plugin` i `xfce4-panel-profiles` są instalowane w warstwie kontenera:
-  przetrwają stop/start, ale **nie odtworzenie** kontenera. Docelowo dodać je do obrazu.
+- Pakiety `xfce4-docklike-plugin` i `xfce4-panel-profiles` są w obrazach od `stos/obraz-windows/` (16.12.2026). `wdroz-kontener.sh` doinstalowuje je tylko, gdy kontener jest jeszcze na starym obrazie:
+  wtedy przetrwają stop/start, ale nie odtworzenie kontenera.
 
 ## Źródła i licencje
 Fluent-gtk-theme i Fluent-icon-theme (vinceliuice), Win11-icon-theme i We10XOS-cursors (yeyushengfan258), wszystkie GPL-3.0;

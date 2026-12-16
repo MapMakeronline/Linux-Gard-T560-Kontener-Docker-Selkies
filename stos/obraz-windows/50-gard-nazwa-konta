@@ -1,0 +1,4 @@
+#!/bin/bash
+# GARD: w menu Start zamiast "abc" pokazuj login pulpitu (z TITLE="Pulpit Linux - <login>")
+n="${TITLE#Pulpit Linux - }"
+[ -n "$n" ] && [ "$n" != "$TITLE" ] && chfn -f "$n" abc >/dev/null 2>&1 || true
