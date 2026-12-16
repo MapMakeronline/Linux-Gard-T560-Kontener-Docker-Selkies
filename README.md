@@ -18,3 +18,6 @@ Dane w repozytorium są zanonimizowane: loginy zamienione na `admin1`, `uzytkown
 
 ## Stan
 Obrazy: `selkies-qgis:2` (większość pulpitów) i `selkies-qgis:3` (QGIS 3.44). Bez GPU – obraz kodowany na CPU (x264).
+
+## Zmiany
+- [`wyglad-windows/`](wyglad-windows/) – wygląd Windows 11 dla pulpitów XFCE (pasek, menu Start, motyw, ikony, skrypty wdrożenia). Zastępuje wygląd z `pulpit-xfce/`; kopia starych ustawień zostaje w każdym pulpicie.

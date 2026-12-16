@@ -1,0 +1,21 @@
+/* GARD: mikrofon i glosnosc na pasku mniejsze (jak 24 px) */
+#pulseaudio-12 image, #pulseaudio-button image { -gtk-icon-transform: scale(0.75); }
+
+/* GARD: etykiety ikon na pulpicie (ciemne, na jasna tapete) */
+XfdesktopIconView.view, .xfdesktop-icon-view.view {
+  background-color: transparent;
+  color: #1b1b1b;
+  text-shadow: 0 0 3px rgba(255,255,255,0.9);
+  font-family: "Selawik";
+}
+XfdesktopIconView.view:selected, .xfdesktop-icon-view.view:selected,
+XfdesktopIconView.view.label:selected, .xfdesktop-icon-view.view.label:selected {
+  background-color: rgba(153,209,255,0.35);
+  color: #1b1b1b;
+  border-radius: 2px;
+}
+XfdesktopIconView.view.label, .xfdesktop-icon-view.view.label {
+  background-color: transparent;
+  color: #1b1b1b;
+  text-shadow: 0 0 3px rgba(255,255,255,0.9);
+}
